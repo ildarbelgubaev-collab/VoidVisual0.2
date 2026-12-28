@@ -13,7 +13,7 @@ jobs:
           mkdir -p src/main/java/v src/main/resources
           echo "pluginManagement{repositories{maven{url='https://maven.fabricmc.net/'};gradlePluginPortal()}}rootProject.name='VoidVisual'">settings.gradle
           cat>build.gradle<<'E'
-          plugins{id 'fabric-loom' version '1.14-SNAPSHOT';id 'java'}
+          plugins{id 'net.fabricmc.fabric-loom-remap' version '1.14-SNAPSHOT';id 'java'}
           version='1.0.0';group='v';repositories{maven{url='https://maven.fabricmc.net/'}}
           dependencies{minecraft 'com.mojang:minecraft:1.21.11';mappings 'net.fabricmc:yarn:1.21.11+build.4:v2';modImplementation 'net.fabricmc:fabric-loader:0.18.4';modImplementation 'net.fabricmc.fabric-api:fabric-api:0.141.1+1.21.11'}
           java{sourceCompatibility=JavaVersion.VERSION_21;targetCompatibility=JavaVersion.VERSION_21}
