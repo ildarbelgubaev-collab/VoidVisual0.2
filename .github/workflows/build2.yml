@@ -11,7 +11,7 @@ jobs:
         with: {gradle-version: '9.2.1'}
       - run: |
           mkdir -p src/main/java/v src/main/resources
-          echo "pluginManagement{repositories{maven{url='https://maven.fabricmc.net/'};gradlePluginPortal()}}rootProject.name='VoidVisual'">settings.gradle
+          echo "pluginManagement{repositories{maven{url='https://maven.fabricmc.net/'};gradlePluginPortal()}};rootProject.name='VoidVisual'">settings.gradle
           cat>build.gradle<<'E'
           plugins{id 'net.fabricmc.fabric-loom-remap' version '1.14-SNAPSHOT';id 'java'}
           version='1.0.0';group='v';repositories{maven{url='https://maven.fabricmc.net/'}}
